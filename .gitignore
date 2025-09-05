@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environment
+.env/
+.venv/
+venv/
+ENV/
+
+# Output figures
+graph/*.png
+graph/*.eps
